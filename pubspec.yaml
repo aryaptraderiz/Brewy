@@ -1,0 +1,55 @@
+name: Brewy
+description: Brewy POS - Coffee Shop Point of Sale App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # ── Firebase ──────────────────────────────────────────────
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.2
+
+  # UI & Chart
+  fl_chart: ^0.68.0
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+
+  # QR Code
+  qr_flutter: ^4.1.0
+
+  # PDF & Print
+  pdf: ^3.10.8
+  flutter_local_notifications: ^18.0.1
+  printing: ^5.12.0
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  shared_preferences: ^2.2.2
+  google_fonts: ^6.2.1
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
